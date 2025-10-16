@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - VIVY</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .home-container {
+            padding: 40px;
+            max-width: 800px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .home-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .home-header .logo-container img {
+            width: 80px;
+        }
+
+        .home-header h1 {
+            font-size: 28px;
+            font-weight: 700;
+        }
+        
+        .user-icon {
+            font-size: 24px;
+            color: #27ae60;
+        }
+
+        .about-section {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+        }
+
+        .about-section h2 {
+            font-size: 24px;
+            margin-top: 0;
+            font-weight: 500;
+        }
+
+        .product-list {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .product-card {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            text-align: center; 
+            width: calc(33.333% - 20px);
+            box-sizing: border-box;
+            transition: transform 0.2s ease;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .product-card h3 {
+            font-size: 18px;
+            margin: 0;
+            color: #333;
+        }
+
+        .product-card p {
+            font-size: 16px;
+            color: #666;
+            margin: 5px 0 15px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="menu-container">
+        <div class="hamburger-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav class="side-menu">
+            <a href="home.html">Início</a>
+            <a href="perfil.html">Perfil</a>
+            <a href="carrinho.html">Carrinho</a>
+        </nav>
+    </div>
+    <div class="home-container">
+        </div>
+    <div class="home-container">
+        <header class="home-header">
+    <div class="header-content">
+        <img src="./images/logo-Photoroom.png" alt="Logo Vivy">
+        <h1>Vivy</h1>
+    </div>
+</header>
+
+        <section class="about-section">
+            <h2>VIVY é um vaso inteligente que cuida de sua planta de forma prática e inovadora.</h2>
+        </section>
+
+        <section class="product-list">
+            <div class="product-card">
+                <img src="./images/vaso1 - Copia.jpg" alt="Vaso 1">
+                <h3>Vaso Vivy</h3>
+                <p>R$ 119,99</p>
+                <a href="detalhes_produto.html" class="details-button">Comprar</a>
+            </div>
+            <div class="product-card">
+                <img src="./images/vaso2 - Copia.jpg" alt="Vaso 2">
+                <h3>Vaso Vivy</h3>
+                <p>R$ 119,99</p>
+                <a href="detalhes_produto.html" class="details-button">Comprar</a>
+            </div>
+            <div class="product-card">
+                <img src="./images/vaso3 - Copia.jpg" alt="Vaso 3">
+                <h3>Vaso Vivy</h3>
+                <p>R$ 119,99</p>
+                <a href="detalhes_produto.html" class="details-button">Comprar</a>
+            </div>
+            </section>
+    </div>
+</body>
+</html>

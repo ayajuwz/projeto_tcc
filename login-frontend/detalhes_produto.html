@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Produto</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .details-container {
+            max-width: 800px;
+            margin: auto;
+            padding: 40px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .product-image-container {
+            margin-bottom: 30px;
+        }
+
+        .product-image-container img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .product-info h2 {
+            font-size: 28px;
+            font-weight: 500;
+            margin: 0 0 10px;
+        }
+
+        .product-info p {
+            font-size: 18px;
+            color: #666;
+            margin: 0 0 20px;
+            line-height: 1.6;
+        }
+
+        .price {
+            font-size: 24px;
+            font-weight: 700;
+            color: #2ecc71;
+            margin-bottom: 25px;
+        }
+        
+        
+        .add-to-cart-button {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(to right, #2ecc71, #27ae60);
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 18px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+        
+        .add-to-cart-button:hover {
+            background: linear-gradient(to right, #27ae60, #2ecc71);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-container">
+        <div class="hamburger-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav class="side-menu">
+            <a href="home.html">Início</a>
+            <a href="perfil.html">Perfil</a>
+            <a href="carrinho.html">Carrinho</a>
+        </nav>
+    </div>
+
+    <div class="home-container">
+        <header class="home-header">
+            <div class="header-content">
+                <img src="images/logo.png" alt="Logo Vivy">
+                <h1>Vivy</h1>
+            </div>
+            <a href="perfil.html" class="user-icon-link">
+                <div class="user-icon">👤</div>
+            </a>
+        </header>
+
+        <section class="about-section">
+            </section>
+
+        <section class="product-list">
+            </section>
+    </div>
+    <div class="details-container">
+        <div class="product-image-container">
+            <img src="./images/vaso1 - Copia.jpg" alt="Vaso Vivy">
+        </div>
+
+        <div class="product-info">
+            <h2>Vaso Inteligente</h2>
+            <p>VIVY é um vaso inteligente que cuida de sua planta de forma prática e inovadora.</p>
+            <p class="price">R$ 119,99</p>
+            <button class="add-to-cart-button">Adicionar ao Carrinho</button>
+        </div>
+    </div>
+    <script src="detalhes_produto.js"></script>
+</body>
+</html>

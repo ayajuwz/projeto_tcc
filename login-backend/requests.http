@@ -1,0 +1,35 @@
+
+POST http://localhost:3000/register
+Content-Type: application/json
+
+{
+    "nome_completo": "Nome de Teste",
+    "email": "teste@email.com",
+    "senha": "senha123"
+}
+
+
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+    "email": "teste@email.com",
+    "senha": "senha123"
+}
+
+
+POST http://localhost:3000/forgot-password
+Content-Type: application/json
+
+{
+    "email": "teste@email.com"
+}
+
+
+POST http://localhost:3000/reset-password
+Content-Type: application/json
+
+{
+    "token": "cole_o_token_aqui",
+    "novaSenha": "nova_senha_123"
+}
